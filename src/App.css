@@ -1,0 +1,36 @@
+/* Use your previous CSS but add these React-specific container rules */
+.app-container {
+  background-color: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+#container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 60vh;
+  padding: 50px;
+  gap: 8px;
+}
+
+.bar {
+  width: 40px;
+  background-color: #64748b;
+  position: relative;
+  transition: background-color 0.2s;
+}
+
+.bar-value { position: absolute; top: -25px; width: 100%; text-align: center; }
+
+/* States */
+.bar-comparing { background-color: #f43f5e !important; }
+.bar-swapping { background-color: #fbbf24 !important; }
+.bar-sorted { background-color: #10b981 !important; }
+
+/* Legend */
+.legend { display: flex; justify-content: center; gap: 20px; padding: 20px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.red { background: #f43f5e; }
+.yellow { background: #fbbf24; }
+.green { background: #10b981; }
